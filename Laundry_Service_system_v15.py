@@ -36,7 +36,7 @@ if __name__ == "__main__":
     os.chdir(BASE_DIR)
 
 # =================================================================
-# MODULE 1: module1.py
+# MODULE 1: module1.py-Tew Park Yih-260WMD2080
 # =================================================================
 if __name__ == "__main__" and sys.argv[1:] == ["--module", 'module1.py']:
     from datetime import datetime
@@ -594,7 +594,7 @@ Customer records are stored in customers.txt.
     raise SystemExit(0)
 
 # =================================================================
-# MODULE 2: module2.py
+# MODULE 2: module2.py-Evan Tey Khai Yang-260WMD2513
 # =================================================================
 if __name__ == "__main__" and sys.argv[1:3] == ["--module", 'module2.py']:
     """
@@ -971,7 +971,7 @@ Features: create, view, search, update and delete laundry orders
     raise SystemExit(0)
 
 # =================================================================
-# MODULE 3: laundry_tracking_module3.py
+# MODULE 3: laundry_tracking_module3.py-Lim Joe Hoong
 # =================================================================
 if __name__ == "__main__" and sys.argv[1:] == ["--module", 'laundry_tracking_module3.py']:
     # Module 3: Laundry Service Tracking
@@ -1193,7 +1193,7 @@ if __name__ == "__main__" and sys.argv[1:] == ["--module", 'laundry_tracking_mod
     raise SystemExit(0)
 
 # =================================================================
-# MODULE 4: module_4.py
+# MODULE 4: module_4.py-Teo Yee Jay-260WMD2479
 # =================================================================
 if __name__ == "__main__" and sys.argv[1:3] == ["--module", 'module_4.py']:
     import tkinter as tk
@@ -1825,7 +1825,9 @@ if __name__ == "__main__" and sys.argv[1:3] == ["--module", 'module_4.py']:
 
     raise SystemExit(0)
 
-# MODULE 5: REPORTING AND MAIN MENU
+#===========================================================
+# MODULE 5: REPORTING AND MAIN MENU-Lim Yi Sheng-260WMD2535
+#===========================================================
 import os
 import sys
 import subprocess
